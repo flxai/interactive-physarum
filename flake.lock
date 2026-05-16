@@ -1,0 +1,62 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1778443072,
+        "narHash": "sha256-zi7/fsqM/kFdNuED//4WOCUtezGtKKqRNORjMvfwjnA=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "da5ad661ba4e5ef59ba743f0d112cbc30e474f32",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-freeimage": {
+      "locked": {
+        "lastModified": 1767313136,
+        "narHash": "sha256-16KkgfdYqjaeRGBaYsNrhPRRENs0qzkQVUooNHtoy2w=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ac62194c3917d5f474c1a844b6fd6da2db95077d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-25.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "ofxGamepad": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1735347216,
+        "narHash": "sha256-3LoadKW1ixoZCjSCTKbjFakpv8JpqEq9F/28Bv2DgYU=",
+        "owner": "Bleuje",
+        "repo": "ofxGamepad",
+        "rev": "cc54aa5793c68fd01b70f4f4e3badcab58189e80",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Bleuje",
+        "repo": "ofxGamepad",
+        "rev": "cc54aa5793c68fd01b70f4f4e3badcab58189e80",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-freeimage": "nixpkgs-freeimage",
+        "ofxGamepad": "ofxGamepad"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
