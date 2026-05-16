@@ -37,6 +37,8 @@ class ofApp : public ofBaseApp
 {
 
 public:
+    bool setInitialPoints(int penPointIndex, int backgroundPointIndex);
+
     void setup();
     void update();
     void draw();

@@ -2,6 +2,12 @@
 
 #include "ofApp.h"
 
+bool ofApp::setInitialPoints(int penPointIndex, int backgroundPointIndex)
+{
+    return pointsDataManager.setPointIndex(0, penPointIndex) &&
+           pointsDataManager.setPointIndex(1, backgroundPointIndex);
+}
+
 //--------------------------------------------------------------
 void ofApp::setup()
 {
@@ -99,6 +105,8 @@ void ofApp::setup()
     ////////////////////////////////////////
 
     std::cout << "Number of points : " << pointsDataManager.getNumberOfPoints() << std::endl;
+    std::cout << "Initial points : " << pointsDataManager.getPointName(0)
+              << " / " << pointsDataManager.getPointName(1) << std::endl;
 
     paramsUpdate();
 

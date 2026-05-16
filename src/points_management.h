@@ -88,6 +88,25 @@ struct PointsDataManager
     }
   }
 
+  bool isValidPointIndex(int pointIndex)
+  {
+    return pointIndex >= 0 && pointIndex < int(selectedPoints.size());
+  }
+
+  bool setPointIndex(int selectionIndex, int pointIndex)
+  {
+    if(selectionIndex < 0 || selectionIndex >= NUMBER_OF_USED_POINTS || !isValidPointIndex(pointIndex))
+    {
+      return false;
+    }
+
+    selectedIndices[selectionIndex] = pointIndex;
+    usedPointsTargets[selectionIndex] = currentPointsData[selectedPoints[pointIndex]];
+    currentPointValues[selectionIndex] = usedPointsTargets[selectionIndex];
+
+    return true;
+  }
+
   void resetCurrentPoint()
   {
     int chosenPoint = selectedIndices[currentSelectionIndex];
